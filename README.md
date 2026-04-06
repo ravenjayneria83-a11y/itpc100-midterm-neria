@@ -1,1 +1,0 @@
-# itpc100-midterm-neria
